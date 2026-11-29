@@ -9,7 +9,19 @@
     "geom:bbox":"38.66083,9.03528,38.66083,9.03528",
     "geom:latitude":9.03528,
     "geom:longitude":38.66083,
+    "gn:admin1_code":"51",
+    "gn:asciiname":"Burayu",
+    "gn:country_code":"ET",
+    "gn:dem":2508,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640444,
+    "gn:latitude":9.03528,
+    "gn:longitude":38.66083,
+    "gn:modification_date":"2023-11-30",
+    "gn:name":"Burayu",
     "gn:population":101400,
+    "gn:timezone":"Africa/Addis_Ababa",
     "iso:country":"ET",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695239 (West Shewa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640444"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895008386,
-    "wof:lastmodified":1795733022,
+    "wof:lastmodified":1795932480,
     "wof:name":"Burayu",
     "wof:parent_id":1108695239,
     "wof:placetype":"locality",
