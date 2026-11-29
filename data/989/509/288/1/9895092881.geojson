@@ -9,7 +9,20 @@
     "geom:bbox":"45.64603,5.75279,45.64603,5.75279",
     "geom:latitude":5.75279,
     "geom:longitude":45.64603,
+    "gn:admin1_code":"52",
+    "gn:admin2_code":"11750835",
+    "gn:asciiname":"Kahandhale",
+    "gn:country_code":"ET",
+    "gn:dem":346,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6311119,
+    "gn:latitude":5.75279,
+    "gn:longitude":45.64603,
+    "gn:modification_date":"2023-04-03",
+    "gn:name":"Kahandhale",
     "gn:population":18000,
+    "gn:timezone":"Africa/Addis_Ababa",
     "iso:country":"ET",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695185 (Korahe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6311119: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6311119"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092881,
-    "wof:lastmodified":1795747141,
+    "wof:lastmodified":1795932480,
     "wof:name":"Kahandhale",
     "wof:parent_id":1108695185,
     "wof:placetype":"locality",

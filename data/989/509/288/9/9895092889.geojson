@@ -9,7 +9,19 @@
     "geom:bbox":"36.75955,14.20226,36.75955,14.20226",
     "geom:latitude":14.20226,
     "geom:longitude":36.75955,
+    "gn:admin1_code":"53",
+    "gn:asciiname":"Adebaye",
+    "gn:country_code":"ET",
+    "gn:dem":649,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640453,
+    "gn:latitude":14.20226,
+    "gn:longitude":36.75955,
+    "gn:modification_date":"2023-11-30",
+    "gn:name":"Adebaye",
     "gn:population":21800,
+    "gn:timezone":"Africa/Addis_Ababa",
     "iso:country":"ET",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695229 (W. Tigray), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640453: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640453"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895092889,
-    "wof:lastmodified":1795747141,
+    "wof:lastmodified":1795932480,
     "wof:name":"Adebaye",
     "wof:parent_id":1108695229,
     "wof:placetype":"locality",
