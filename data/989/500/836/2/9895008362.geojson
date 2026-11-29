@@ -9,6 +9,18 @@
     "geom:bbox":"38.00267,6.142382,39.135849,7.168602",
     "geom:latitude":6.66897,
     "geom:longitude":38.547864,
+    "gn:admin1_code":"SI",
+    "gn:asciiname":"Sidama Region",
+    "gn:country_code":"ET",
+    "gn:dem":1848,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":8299784,
+    "gn:latitude":6.718,
+    "gn:longitude":38.448,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Sidama Region",
+    "gn:timezone":"Africa/Addis_Ababa",
     "iso:country":"ET",
     "label:eng_x_preferred_longname":[
         "Sidama Region"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Sidama (421204421). Each member is assigned to the region that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. Every zone has at least 85% of those places in one region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 8299784: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8299784"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008362,
-    "wof:lastmodified":1795729991,
+    "wof:lastmodified":1795932480,
     "wof:name":"Sidama",
     "wof:parent_id":85632257,
     "wof:placetype":"region",

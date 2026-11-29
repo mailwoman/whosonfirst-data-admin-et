@@ -9,6 +9,18 @@
     "geom:bbox":"34.189015,5.334055,37.539517,8.086452",
     "geom:latitude":6.741583,
     "geom:longitude":35.81207,
+    "gn:admin1_code":"SW",
+    "gn:asciiname":"South West Ethiopia Peoples' Region",
+    "gn:country_code":"ET",
+    "gn:dem":1650,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12902784,
+    "gn:latitude":7.26212,
+    "gn:longitude":36.23569,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"South West Ethiopia Peoples' Region",
+    "gn:timezone":"Africa/Addis_Ababa",
     "iso:country":"ET",
     "label:eng_x_preferred_longname":[
         "South West Ethiopia Peoples' Region"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Bench Maji (890450041), Dawro (1108695147), Keffa (1108695181), Sheka (1108695217). Each member is assigned to the region that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. Every zone has at least 85% of those places in one region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12902784: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902784"
         }
     ],
     "mz:hierarchy_label":1,
@@ -67,7 +84,7 @@
         }
     ],
     "wof:id":9895008363,
-    "wof:lastmodified":1795729991,
+    "wof:lastmodified":1795932480,
     "wof:name":"South West Ethiopia Peoples'",
     "wof:parent_id":85632257,
     "wof:placetype":"region",
