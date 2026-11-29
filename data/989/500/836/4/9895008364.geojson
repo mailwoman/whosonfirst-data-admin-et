@@ -9,6 +9,18 @@
     "geom:bbox":"35.788189,4.443766,38.442562,7.192162",
     "geom:latitude":5.784333,
     "geom:longitude":36.938819,
+    "gn:admin1_code":"56",
+    "gn:asciiname":"South Ethiopia Regional State",
+    "gn:country_code":"ET",
+    "gn:dem":1956,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12902766,
+    "gn:latitude":6.86327,
+    "gn:longitude":37.7351,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"South Ethiopia Regional State",
+    "gn:timezone":"Africa/Addis_Ababa",
     "iso:country":"ET",
     "label:eng_x_preferred_longname":[
         "South Ethiopia Region"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Gedeo (421204107), Amaro SW (1108695129), Basketo SW (1108695139), Burji SW (1108695143), Dirashe SW (1108695151), Gamo Gofa (1108695167), Konso SW (1108695183), South Omo (1108695219), Welayita (1108695237). Each member is assigned to the region that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. Every zone has at least 85% of those places in one region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12902766: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902766"
         }
     ],
     "mz:hierarchy_label":1,
@@ -64,7 +81,7 @@
         }
     ],
     "wof:id":9895008364,
-    "wof:lastmodified":1795729991,
+    "wof:lastmodified":1795932480,
     "wof:name":"South Ethiopia",
     "wof:parent_id":85632257,
     "wof:placetype":"region",

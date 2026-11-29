@@ -9,7 +9,20 @@
     "geom:bbox":"37.65263,6.92471,37.65263,6.92471",
     "geom:latitude":6.92471,
     "geom:longitude":37.65263,
+    "gn:admin1_code":"56",
+    "gn:admin2_code":"326423",
+    "gn:asciiname":"Gununo",
+    "gn:country_code":"ET",
+    "gn:dem":1932,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":13308376,
+    "gn:latitude":6.92471,
+    "gn:longitude":37.65263,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Gununo",
     "gn:population":84510,
+    "gn:timezone":"Africa/Addis_Ababa",
     "iso:country":"ET",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108695237 (Welayita), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308376: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308376"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092895,
-    "wof:lastmodified":1795747141,
+    "wof:lastmodified":1795932480,
     "wof:name":"Gununo",
     "wof:parent_id":1108695237,
     "wof:placetype":"locality",

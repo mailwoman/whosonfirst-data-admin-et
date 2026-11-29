@@ -9,7 +9,19 @@
     "geom:bbox":"38.40887,5.78009,38.40887,5.78009",
     "geom:latitude":5.78009,
     "geom:longitude":38.40887,
+    "gn:admin1_code":"51",
+    "gn:asciiname":"Kercha",
+    "gn:country_code":"ET",
+    "gn:dem":1959,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640458,
+    "gn:latitude":5.78009,
+    "gn:longitude":38.40887,
+    "gn:modification_date":"2023-11-30",
+    "gn:name":"Kercha",
     "gn:population":20500,
+    "gn:timezone":"Africa/Addis_Ababa",
     "iso:country":"ET",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421188225 (Borena), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640458: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640458"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895092892,
-    "wof:lastmodified":1795747141,
+    "wof:lastmodified":1795932480,
     "wof:name":"Kercha",
     "wof:parent_id":421188225,
     "wof:placetype":"locality",
