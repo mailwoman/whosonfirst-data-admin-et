@@ -26,6 +26,12 @@
     "lbl:bbox":"38.98234,13.60448,39.02234,13.64448",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885766551013: \"493f6d07-4f0d-4398-a976-5c5a3dc1158e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":327740
+        "gn:id":327740,
+        "ovtr:id":"493f6d07-4f0d-4398-a976-5c5a3dc1158e"
     },
     "wof:country":"ET",
     "wof:geomhash":"69538cad168882f1eac043addc0d41db",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1309940063,
-    "wof:lastmodified":1566593537,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tembien",
     "wof:parent_id":1108695145,
     "wof:placetype":"locality",

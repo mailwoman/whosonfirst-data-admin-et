@@ -26,6 +26,12 @@
     "lbl:bbox":"38.84667,9.53,38.88667,9.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024113902499: \"72c51fa3-f086-4edc-b2b3-9b2cfa4136be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":330355
+        "gn:id":330355,
+        "ovtr:id":"72c51fa3-f086-4edc-b2b3-9b2cfa4136be"
     },
     "wof:country":"ET",
     "wof:geomhash":"d3417f094875cf90dec80c9ae9f9db97",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344194385,
-    "wof:lastmodified":1566592958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Muke T'uri",
     "wof:parent_id":1108695199,
     "wof:placetype":"locality",

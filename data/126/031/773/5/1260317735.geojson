@@ -26,6 +26,12 @@
     "lbl:bbox":"37.36333,13.74667,37.40333,13.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8530891015487: \"adb1d3a3-b704-4693-838e-fb98cd81b461\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":344988
+        "gn:id":344988,
+        "ovtr:id":"adb1d3a3-b704-4693-838e-fb98cd81b461"
     },
     "wof:country":"ET",
     "wof:geomhash":"ee911f7f780d3b7cac8c23fd0df96bf3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260317735,
-    "wof:lastmodified":1566593350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adi Resene",
     "wof:parent_id":1108695229,
     "wof:placetype":"locality",

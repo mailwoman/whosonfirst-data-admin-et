@@ -26,6 +26,12 @@
     "lbl:bbox":"36.93,11.58,36.97,11.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609178084905: \"5d356fcf-c7c2-487b-a8e6-8c46bf8125a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":325773
+        "gn:id":325773,
+        "ovtr:id":"5d356fcf-c7c2-487b-a8e6-8c46bf8125a2"
     },
     "wof:country":"ET",
     "wof:geomhash":"ed36cb1c2ba85d80cdd1ac0991e82f56",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293323303,
-    "wof:lastmodified":1566593072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yismala Giyorgis",
     "wof:parent_id":1108695223,
     "wof:placetype":"locality",

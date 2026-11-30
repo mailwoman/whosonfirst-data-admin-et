@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12640446: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12640446"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8833890189175: \"e3b7e8ad-72bc-4067-ae66-a647f6c03f24\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12640446
+        "gn:id":12640446,
+        "ovtr:id":"e3b7e8ad-72bc-4067-ae66-a647f6c03f24"
     },
     "wof:country":"ET",
     "wof:geomhash":"9818cac0fc53905c92dc3ef479263515",
@@ -73,7 +78,7 @@
         }
     ],
     "wof:id":9895092885,
-    "wof:lastmodified":1795932480,
+    "wof:lastmodified":1796066469,
     "wof:name":"May Cadera",
     "wof:parent_id":1108695229,
     "wof:placetype":"locality",

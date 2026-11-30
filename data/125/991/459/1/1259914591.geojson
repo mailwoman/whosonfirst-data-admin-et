@@ -26,6 +26,12 @@
     "lbl:bbox":"34.71333,9.73,34.75333,9.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281019568788: \"931bdb4b-1f14-4c24-b27e-09602916668b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":342788
+        "gn:id":342788,
+        "ovtr:id":"931bdb4b-1f14-4c24-b27e-09602916668b"
     },
     "wof:country":"ET",
     "wof:geomhash":"893cbb2bb87e5e2154c2837df6dfb563",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259914591,
-    "wof:lastmodified":1566593693,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bambesi",
     "wof:parent_id":1108695133,
     "wof:placetype":"locality",

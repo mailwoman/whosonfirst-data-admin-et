@@ -26,6 +26,12 @@
     "lbl:bbox":"39.50833,12.99972,39.54833,13.03972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001915944861: \"cd3903de-b7e1-4d84-b3e3-91592a0cc656\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":342223
+        "gn:id":342223,
+        "ovtr:id":"cd3903de-b7e1-4d84-b3e3-91592a0cc656"
     },
     "wof:country":"ET",
     "wof:geomhash":"93edbd3575201dd6d003d57e44059866",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293234559,
-    "wof:lastmodified":1566593031,
+    "wof:lastmodified":1796066469,
     "wof:name":"Betmera",
     "wof:parent_id":1108695207,
     "wof:placetype":"locality",

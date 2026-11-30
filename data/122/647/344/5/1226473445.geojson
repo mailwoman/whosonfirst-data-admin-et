@@ -26,6 +26,12 @@
     "lbl:bbox":"39.54833,13.56278,39.58833,13.60278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8962637838184: \"3c6764ca-68a1-48d6-afbd-715d9e50febe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":331375
+        "gn:id":331375,
+        "ovtr:id":"3c6764ca-68a1-48d6-afbd-715d9e50febe"
     },
     "wof:country":"ET",
     "wof:geomhash":"77cc6cfd45307617d8ba7e726905024e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226473445,
-    "wof:lastmodified":1566593831,
+    "wof:lastmodified":1796066469,
     "wof:name":"May Mekden",
     "wof:parent_id":1108695161,
     "wof:placetype":"locality",

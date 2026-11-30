@@ -26,6 +26,12 @@
     "lbl:bbox":"39.36003,13.6082,39.40003,13.6482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421029608319: \"e35fb6a8-411c-4431-9800-9ee691dbcee1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":326236
+        "gn:id":326236,
+        "ovtr:id":"e35fb6a8-411c-4431-9800-9ee691dbcee1"
     },
     "wof:country":"ET",
     "wof:geomhash":"9b3bcdafb59b527c783fd03620fc9d28",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326764395,
-    "wof:lastmodified":1566592845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wergesha",
     "wof:parent_id":1108695145,
     "wof:placetype":"locality",

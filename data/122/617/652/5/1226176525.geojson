@@ -26,6 +26,12 @@
     "lbl:bbox":"39.1857,13.68929,39.2257,13.72929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293376340834: \"f3eea3f7-0006-49c4-a55d-605e02f441a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":345086
+        "gn:id":345086,
+        "ovtr:id":"f3eea3f7-0006-49c4-a55d-605e02f441a0"
     },
     "wof:country":"ET",
     "wof:geomhash":"bb1979984d13a6153f9bec2d3e0193d2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226176525,
-    "wof:lastmodified":1566593762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adi Idaga",
     "wof:parent_id":1108695145,
     "wof:placetype":"locality",

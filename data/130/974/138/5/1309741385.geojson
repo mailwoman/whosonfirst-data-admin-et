@@ -26,6 +26,12 @@
     "lbl:bbox":"37.46333,10.53,37.50333,10.57",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772618569362: \"0e094c58-9f72-42f1-8d8e-3f041173dcaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":339473
+        "gn:id":339473,
+        "ovtr:id":"0e094c58-9f72-42f1-8d8e-3f041173dcaf"
     },
     "wof:country":"ET",
     "wof:geomhash":"485f6a01d0ee21cac2b6816d2689d573",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309741385,
-    "wof:lastmodified":1566593544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dembech'a",
     "wof:parent_id":1108695223,
     "wof:placetype":"locality",

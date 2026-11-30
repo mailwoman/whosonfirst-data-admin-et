@@ -26,6 +26,12 @@
     "lbl:bbox":"39.83,11.71333,39.87,11.75333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8080027296815: \"a896c1dd-973a-42aa-b72e-92686a1ed780\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":333062
+        "gn:id":333062,
+        "ovtr:id":"a896c1dd-973a-42aa-b72e-92686a1ed780"
     },
     "wof:country":"ET",
     "wof:geomhash":"2657ed732ebfab037a282187387bab92",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225975513,
-    "wof:lastmodified":1566593808,
+    "wof:lastmodified":1796066469,
     "wof:name":"K'ilenti",
     "wof:parent_id":1108695201,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"43.31306,9.57639,43.35306,9.61639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306608145897: \"62e64e65-060e-48f6-beab-0ac39be491c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":327435,
+        "ovtr:id":"62e64e65-060e-48f6-beab-0ac39be491c1",
         "wk:page":"Tog_Wajaale"
     },
     "wof:country":"ET",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1277018619,
-    "wof:lastmodified":1566593113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Togoch'ale",
     "wof:parent_id":421188343,
     "wof:placetype":"locality",

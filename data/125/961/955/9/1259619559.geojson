@@ -26,6 +26,12 @@
     "lbl:bbox":"39.51376,13.00069,39.55376,13.04069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317698388292: \"14d64df0-5290-4f59-ab99-4415e8bb07d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6716822
+        "gn:id":6716822,
+        "ovtr:id":"14d64df0-5290-4f59-ab99-4415e8bb07d2"
     },
     "wof:country":"ET",
     "wof:geomhash":"f32dddb7c3d2951da53f0c525860fea7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259619559,
-    "wof:lastmodified":1566593723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ynda Medhane Alem",
     "wof:parent_id":1108695207,
     "wof:placetype":"locality",

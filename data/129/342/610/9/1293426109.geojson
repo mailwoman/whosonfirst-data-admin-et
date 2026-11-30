@@ -26,6 +26,12 @@
     "lbl:bbox":"39.53638,13.6748,39.57638,13.7148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8020720898475: \"77e6fb06-8bd3-47e7-a241-f5b1b84f9d44\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":328594
+        "gn:id":328594,
+        "ovtr:id":"77e6fb06-8bd3-47e7-a241-f5b1b84f9d44"
     },
     "wof:country":"ET",
     "wof:geomhash":"ee106fc6f70377766fd1ec43530f26d0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293426109,
-    "wof:lastmodified":1566593086,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sherafu",
     "wof:parent_id":1108695161,
     "wof:placetype":"locality",

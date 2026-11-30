@@ -47,6 +47,10 @@
             "citation":"GeoNames row 12640453: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
             "property":"gn:geonameid",
             "url":"https://www.geonames.org/12640453"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8445427528828: \"89617015-bcaf-4fbc-b93e-aba3eb76d9c4\"",
+            "property":"wof:concordances"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":12640453
+        "gn:id":12640453,
+        "ovtr:id":"89617015-bcaf-4fbc-b93e-aba3eb76d9c4"
     },
     "wof:country":"ET",
     "wof:geomhash":"1095a1a306002eb5768444e1f5b57d4e",
@@ -73,7 +78,7 @@
         }
     ],
     "wof:id":9895092889,
-    "wof:lastmodified":1795932480,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adebaye",
     "wof:parent_id":1108695229,
     "wof:placetype":"locality",

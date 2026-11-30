@@ -26,6 +26,12 @@
     "lbl:bbox":"38.23,9.99667,38.27,10.03667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254443783112: \"9f6f8ced-997b-4501-894e-b608734ced1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":336179
+        "gn:id":336179,
+        "ovtr:id":"9f6f8ced-997b-4501-894e-b608734ced1e"
     },
     "wof:country":"ET",
     "wof:geomhash":"2bcc6a756c74b16e9cfd300cb179ae13",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276696571,
-    "wof:lastmodified":1566593139,
+    "wof:lastmodified":1796066469,
     "wof:name":"Goha Ts'iyon",
     "wof:parent_id":1108695199,
     "wof:placetype":"locality",

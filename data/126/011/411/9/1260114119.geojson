@@ -26,6 +26,12 @@
     "lbl:bbox":"46.32028,6.62194,46.36028,6.66194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8918419057319: \"5e9f0abb-19a3-41f9-b203-db6f554bc9c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6311117
+        "gn:id":6311117,
+        "ovtr:id":"5e9f0abb-19a3-41f9-b203-db6f554bc9c3"
     },
     "wof:country":"ET",
     "wof:geomhash":"6848561c9af1d488683b8f66b77647a7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260114119,
-    "wof:lastmodified":1566593368,
+    "wof:lastmodified":1796066469,
     "wof:name":"Levi Abdulla Weyn",
     "wof:parent_id":1108695235,
     "wof:placetype":"locality",

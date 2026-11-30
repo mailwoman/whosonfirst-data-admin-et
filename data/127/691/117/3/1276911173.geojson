@@ -26,6 +26,12 @@
     "lbl:bbox":"37.09667,9.08,37.13667,9.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755023748476: \"72c9e135-206a-491d-ad6a-b80968ca08cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":328667
+        "gn:id":328667,
+        "ovtr:id":"72c9e135-206a-491d-ad6a-b80968ca08cb"
     },
     "wof:country":"ET",
     "wof:geomhash":"0ce99fa21655d1d08a62146f714dd8a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276911173,
-    "wof:lastmodified":1566593195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sheboka",
     "wof:parent_id":1108695239,
     "wof:placetype":"locality",

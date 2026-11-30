@@ -26,6 +26,12 @@
     "lbl:bbox":"38.6467,7.3133,38.6867,7.3533",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8154524964678: \"5fe68aa5-8699-490b-a963-5129bae6ec5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -63,6 +69,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":8643798,
+        "ovtr:id":"5fe68aa5-8699-490b-a963-5129bae6ec5d",
         "wk:page":"Negele_Arsi"
     },
     "wof:country":"ET",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1360103727,
-    "wof:lastmodified":1566593502,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arsi Negele",
     "wof:parent_id":1108695157,
     "wof:placetype":"locality",

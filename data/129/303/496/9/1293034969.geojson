@@ -26,6 +26,12 @@
     "lbl:bbox":"35.88,12.18,35.92,12.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077434152943: \"93416d00-c183-4551-850f-dcc5eb077ddb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":337446
+        "gn:id":337446,
+        "ovtr:id":"93416d00-c183-4551-850f-dcc5eb077ddb"
     },
     "wof:country":"ET",
     "wof:geomhash":"813aa96f77feeade81062a7988d4acbb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293034969,
-    "wof:lastmodified":1566593065,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galegu",
     "wof:parent_id":1108695193,
     "wof:placetype":"locality",

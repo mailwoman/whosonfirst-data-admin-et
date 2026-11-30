@@ -26,6 +26,12 @@
     "lbl:bbox":"39.27808,13.6971,39.31808,13.7371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541580239238: \"5e77b0bd-df59-444f-b279-924f6cec355d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":345292
+        "gn:id":345292,
+        "ovtr:id":"5e77b0bd-df59-444f-b279-924f6cec355d"
     },
     "wof:country":"ET",
     "wof:geomhash":"542f8e5b692497668ed6b061fa1cbdd1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226785381,
-    "wof:lastmodified":1566593834,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adi Amday",
     "wof:parent_id":1108695145,
     "wof:placetype":"locality",
